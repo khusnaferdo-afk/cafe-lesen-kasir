@@ -1,0 +1,25 @@
+{
+  "name": "Cafe Lésen — Rekap Keuangan",
+  "short_name": "Cafe Lésen",
+  "description": "Aplikasi pencatatan keuangan dan kasir Cafe Lésen",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F5F5",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "https://drive.google.com/thumbnail?id=1rDhxbrjdp4c_gdZvwvsJXgmtXc21bKaN&sz=w192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://drive.google.com/thumbnail?id=1rDhxbrjdp4c_gdZvwvsJXgmtXc21bKaN&sz=w512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
